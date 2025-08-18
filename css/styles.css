@@ -604,12 +604,14 @@ img {
 .foot-cont {
     display: flex;
     flex-direction: column;
-    column-gap: 72px;
+    row-gap: 72px;
     align-items: center;
 }
 
 .footer-main-text {
-    margin-bottom: 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .footer-logo {
@@ -631,7 +633,9 @@ img {
 }
 
 .footer-link-cont {
-    margin: 0 0 72px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .footer-icon-list {
@@ -671,11 +675,17 @@ img {
     margin-bottom: 16px;
 }
 
+.footer-form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 
 .footer-form {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    align-items: center;
+    row-gap: 16px;
 }
 
 .footer-form-text {
@@ -684,7 +694,6 @@ img {
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #fff;
-    padding-left: 106px;
     margin-bottom: 16px;
 }
 
@@ -727,4 +736,65 @@ img {
     fill: #fff;
     margin-left: 16px;
 }
+
+
+@media screen and (min-width: 768px) {
+    .foot {
+        display: flex;
+        align-items: flex-start;
+    }
+
+    .foot-cont {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        column-gap: 24px;
+        row-gap: 72px;
+        padding-left: 92px;
+    }
+
+    .footer-main-text {
+        align-items: flex-start;
+    }
+    
+    .footer-link-cont {
+        align-items: flex-start;
+    }
+    
+    .footer-form-container {
+        align-items: flex-start;
+    }
+
+    .footer-form {
+        flex-direction: row;
+        column-gap: 24px;
+    }
+}
+
+@media screen and (min-width: 1158px) {
+    .foot-cont {
+        flex-direction: row;
+        column-gap: 0px;
+        padding: 0px;
+    }
+    
+    .footer-main-text {
+        margin-right: 120px;
+    }
+
+    .footer-link-cont {
+        margin-right: 80px;
+    }
+
+    .footer-btn {
+        transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .footer-btn:hover,
+    .footer-btn:focus {
+        background-color: #404BBF;
+    }
+        
+}
+
 /* #endregion Footer */
