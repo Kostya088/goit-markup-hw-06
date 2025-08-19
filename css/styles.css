@@ -309,6 +309,10 @@ img {
     color: #434455;
 }
 
+.mobile-contacts-list li:first-child a {
+    color: #4d5ae5;
+}
+
 .mobile-link-contact:focus {
     color: #4d5ae5;
 }
@@ -368,9 +372,7 @@ img {
     padding: 72px 0;
 }
 
-@media (-webkit-min-device-pixel-ratio: 2),
-(min-resolution: 192dpi),
-(min-resolution: 2dppx) {
+@media screen and (min-resolution: 192dpi) {
     .hero {
         background-image:
             linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
@@ -438,9 +440,7 @@ img {
 
 /* tablet 2x background*/
 
-@media screen and (min-width: 768px) and (-webkit-min-device-pixel-ratio: 2),
-(min-resolution: 192dpi),
-(min-resolution: 2dppx) {
+@media screen and (min-width: 768px) and (min-resolution: 192dpi) {
     .hero {
         background-image:
             linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
@@ -451,7 +451,7 @@ img {
 
 @media screen and (min-width: 1158px) {
     .hero {
-        max-width: 1158px;
+        max-width: 1440px;
         padding: 188px 0;
         background-image:
             linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
@@ -464,9 +464,7 @@ img {
 
 /* desktop 2x background */
 
-@media screen and (min-width: 1158px) and (-webkit-min-device-pixel-ratio: 2),
-(min-resolution: 192dpi),
-(min-resolution: 2dppx) {
+@media screen and (min-width: 1158px) and (min-resolution: 192dpi) {
     .hero {
         background-image:
             linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
@@ -516,6 +514,7 @@ img {
     line-height: 1.1;
     letter-spacing: 0.02em;
     margin-bottom: 8px;
+    text-align: center;
 }
 
 .features-text {
@@ -529,6 +528,10 @@ img {
     .features-list {
         row-gap: 72px;
         column-gap: 24px;
+    }
+
+    .features-list-title {
+        text-align: start;
     }
 
     .features-list-item {
@@ -870,7 +873,7 @@ img {
 }
 
 .footer-email-input {
-    width: 264px;
+    width: 288px;
     height: 40px;
     border-radius: 4px;
     border: 1px solid #ffffff;
@@ -920,6 +923,7 @@ img {
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
+        align-items: baseline;
         column-gap: 24px;
         row-gap: 72px;
         padding-left: 92px;
@@ -941,13 +945,17 @@ img {
         flex-direction: row;
         column-gap: 24px;
     }
+
+    .footer-email-input {
+        width: 264px;
+    }
 }
 
 @media screen and (min-width: 1158px) {
     .foot-cont {
         flex-direction: row;
         column-gap: 0px;
-        padding: 0px;
+        padding: 0 15px;
     }
     
     .footer-main-text {
